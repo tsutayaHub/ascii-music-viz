@@ -1,2 +1,2 @@
-sounddevice
-numpy
+sounddevice>=0.4.0
+numpy>=1.21.0
